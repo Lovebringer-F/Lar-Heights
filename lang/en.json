@@ -1,0 +1,58 @@
+{
+  "LAR_HEIGHTS": {
+    "Panel": {
+      "Title": "LAR - Heights",
+      "Mode": "Elevation Mode",
+      "ModeNone": "Off (Standard Region)",
+      "ModeFlat": "Flat (Roof / Balcony / Bridge)",
+      "ModeStairs": "Gradient (Stairs / Ramp / Ladder)",
+      "TopElev": "Top Elevation",
+      "BottomElev": "Bottom Elevation",
+      "Direction": "Upward Direction",
+      "DirN": "↑ North (Top)",
+      "DirNE": "↗ North-East",
+      "DirE": "→ East (Right)",
+      "DirSE": "↘ South-East",
+      "DirS": "↓ South (Bottom)",
+      "DirSW": "↙ South-West",
+      "DirW": "← West (Left)",
+      "DirNW": "↖ North-West",
+      "PassUnder": "Passable Underneath (Bridge / Balcony)",
+      "PassUnderHint": "Tokens below the auto-step threshold walk underneath unless approaching via stairs.",
+      "VisualHeader": "Visual Overlay",
+      "ShowDrawing": "Create Drawing Outline",
+      "Opacity": "Opacity",
+      "UseRegionColor": "Use Region Color",
+      "VisiblePlayers": "Visible to Players"
+    },
+    "Settings": {
+      "EnableBridges": {
+        "Name": "Enable Pass-Under Bridges & Balconies",
+        "Hint": "Allows tokens to walk underneath flat regions marked as passable underneath when the height gap exceeds the auto-step threshold."
+      },
+      "MaxStepUp": {
+        "Name": "Auto-Step Up Threshold",
+        "Hint": "Maximum upward height difference (in scene grid units) a token climbs onto a bridge or balcony automatically without stairs."
+      },
+      "PromptBridgeClimb": {
+        "Name": "Ask When Walking Under a Bridge / Balcony",
+        "Hint": "When enabled, stepping from below into a pass-under region opens a dialog asking whether to pass underneath or climb up."
+      },
+      "IgnoreFlying": {
+        "Name": "Ignore Flying Tokens",
+        "Hint": "Tokens using the Fly movement action or with a Flying status effect are never snapped to region elevations."
+      }
+    },
+    "BridgeDialog": {
+      "Title": "Bridge / Balcony",
+      "Content": "<strong>{token}</strong> entered <strong>{region}</strong> ({bridgeElev}{units}) from {underElev}{units}.",
+      "PassUnder": "Pass Underneath ({underElev}{units})",
+      "ClimbUp": "Climb Up ({bridgeElev}{units})"
+    },
+    "Patreon": {
+      "Title": "Lovebringer's Animated Realms",
+      "Desc": "Enjoying LAR - Heights? Support ongoing development and get 4K animated battlemaps on Patreon.",
+      "Btn": "Support on Patreon"
+    }
+  }
+}
